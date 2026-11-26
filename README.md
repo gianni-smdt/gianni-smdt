@@ -6,13 +6,12 @@
 
 - 📍 Industrial IT Administrator from Germany with a strong passion for network engineering, database systems and scripting activities. 
 - 🎓 I gratuated in Computer Science at the University of Applied Sciences Schmalkalden.
-- 📚 FOSS advocate (but sometimes also a sinner in this context).
 - 🎯 Future Goals: Expanding my knowledge, helping fellow coders with my ideas.
   
 ### 📫 Social links
 <p>
 	<a href="mailto:giannischmidt@foss-sm.com"><img img src="https://img.shields.io/badge/Email-%23181717.svg?style=plastic&logoColor=white" alt="Email"/></a>
-	<a href="https://www.linkedin.com/in/gianni-schmidt-7aa3b33b9/"><img src="https://img.shields.io/badge/LinkedIn-%23181717.svg?style=plastic&logoColor=white" alt="Linkedin"/></a>
+	<a href="https://www.linkedin.com/in/gianni-schmidt-43aaaa451/"><img src="https://img.shields.io/badge/LinkedIn-%23181717.svg?style=plastic&logoColor=white" alt="Linkedin"/></a>
 	<a href="https://fosstodon.org/@giannismdt"><img src="https://img.shields.io/badge/Mastodon-%23181717.svg?style=plastic&logoColor=white" alt="Mastodon"/></a>
 </p>
 
