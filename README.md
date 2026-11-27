@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h1>
 
-- 📍 Industrial IT Administrator from Germany with a strong passion for network engineering, database systems and scripting activities. 
+- 📍 Industrial IT Engineer from Germany with a strong passion for networking, database systems, coding activities and computer technology in general. 
 - 🎓 I gratuated in Computer Science at the University of Applied Sciences Schmalkalden.
 - 🎯 Future Goals: Expanding my knowledge, helping fellow coders with my ideas.
   
